@@ -17,6 +17,12 @@
   .proof-card h3{font-size:1rem;margin:0 0 .35rem}
   .proof-card p{font-size:.85rem;color:var(--muted);margin:0 0 .75rem}
   .proof-card a{font-size:.85rem}
+  .table-wrap{overflow-x:auto;margin:.75rem 0 1.25rem;border:1px solid var(--border);border-radius:10px}
+  .table-wrap table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:620px}
+  .table-wrap th,.table-wrap td{padding:.55rem .7rem;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+  .table-wrap th{background:rgba(127,127,127,.08);font-weight:600;white-space:nowrap}
+  .table-wrap tr:last-child td{border-bottom:0}
+  .source-note{font-size:.8rem;color:var(--muted);margin:-.5rem 0 1.5rem}
   .award-link{display:inline-block;margin-top:.35rem;font-size:.85rem}
 </style>
 </head>
@@ -68,11 +74,11 @@
         <div class="award reveal"><h3>2026 中国大学生计算机设计大赛</h3><p>大连理工大学选拔赛校级二等奖（Luminote）。</p><a class="award-link" href="assets/awards/cs-design-cert.jpg" target="_blank" rel="noopener">证明：获奖证书 →</a></div>
         <div class="award reveal"><h3>2026 全国大学生统计建模大赛</h3><p>校级三等奖（队长）。</p><a class="award-link" href="assets/awards/statistics-list.pdf" target="_blank" rel="noopener">证明：校赛获奖名单 →</a></div>
         <div class="award reveal"><h3>2026 第二十二届“攀登杯”创新创业竞赛</h3><p>大工书院院赛二等奖、集成电路学院院赛三等奖。</p><a class="award-link" href="assets/awards/dengpan-2026.jpg" target="_blank" rel="noopener">证明：获奖证书 →</a></div>
-        <div class="award reveal"><h3>2026“橙睿杯”理论先锋角逐赛</h3><p>院三等奖。</p><a class="award-link" href="assets/awards/orange-cup-2026.pdf" target="_blank" rel="noopener">证明：获奖统计表（PDF）→</a></div>
+        <div class="award reveal"><h3>2026“橙睿杯”理论先锋角逐赛</h3><p>院三等奖。</p><a class="award-link" href="assets/awards/orange-cup-2026.xlsx" target="_blank" rel="noopener">证明：获奖统计表（Excel）→</a></div>
         <div class="award reveal"><h3>2025 第22届大连理工大学程序设计竞赛</h3><p>铜奖。</p><a class="award-link" href="assets/awards/programming-22.pdf" target="_blank" rel="noopener">证明：获奖名单 →</a></div>
         <div class="award reveal"><h3>2025 第十六届“大工之星”编程挑战赛</h3><p>铜奖。</p><a class="award-link" href="assets/awards/dagong-star-16.pdf" target="_blank" rel="noopener">证明：获奖名单 →</a></div>
-        <div class="award reveal"><h3>第27届全国大学生英语竞赛（NECCS）</h3><p>三等奖。</p><a class="award-link" href="assets/awards/neccs-2025.pdf" target="_blank" rel="noopener">证明：初赛成绩表（PDF）→</a></div>
-        <div class="award reveal"><h3>第26届青年文学艺术奖</h3><p>院级一等奖、三等奖。</p><a class="award-link" href="assets/awards/youth-literature-2025.pdf" target="_blank" rel="noopener">证明：获奖统计表（PDF）→</a></div>
+        <div class="award reveal"><h3>第27届全国大学生英语竞赛（NECCS）</h3><p>三等奖。</p><a class="award-link" href="assets/awards/neccs-2025.xls" target="_blank" rel="noopener">证明：初赛成绩表（Excel）→</a></div>
+        <div class="award reveal"><h3>第26届青年文学艺术奖</h3><p>院级一等奖、三等奖。</p><a class="award-link" href="assets/awards/youth-literature-2025.xlsx" target="_blank" rel="noopener">证明：获奖统计表（Excel）→</a></div>
         <div class="award reveal"><h3>大连理工大学 L.D 游戏研出彩杯</h3><p>亚军（中单、上单）。</p><a class="award-link" href="https://www.bilibili.com/video/BV1z9qUBcEyP" target="_blank" rel="noopener">比赛视频（B站）→</a></div>
       </div>
     </div>
@@ -94,41 +100,41 @@
           <div class="proof-body"><h3>攀登杯院赛二等奖</h3><p>第二十二届“攀登杯”创新创业竞赛大工书院院赛。</p><a href="assets/awards/dengpan-2026.jpg" target="_blank" rel="noopener">查看原图 →</a></div>
         </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>第二十二届程序设计竞赛</h3><p>大连理工大学，铜奖；PDF 为获奖名单。</p><a href="assets/awards/programming-22.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>第二十二届程序设计竞赛</h3><p>大连理工大学，铜奖；PDF 为获奖名单。</p><a href="assets/awards/programming-22.pdf" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>第十六届“大工之星”</h3><p>编程挑战赛铜奖；PDF 为获奖名单。</p><a href="assets/awards/dagong-star-16.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>第十六届“大工之星”</h3><p>编程挑战赛铜奖；PDF 为获奖名单。</p><a href="assets/awards/dagong-star-16.pdf" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>2026 寒假社会实践优秀团队</h3><p>“芯聚辽沈”实践队；校级优秀团队证明。</p><a href="assets/awards/social-team.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>2026 寒假社会实践优秀团队</h3><p>“芯聚辽沈”实践队；校级优秀团队证明。</p><a href="assets/awards/social-team.pdf" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>2026 寒假社会实践优秀调研报告</h3><p>校级优秀调研报告团队证明。</p><a href="assets/awards/social-report.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>2026 寒假社会实践优秀调研报告</h3><p>校级优秀调研报告团队证明。</p><a href="assets/awards/social-report.pdf" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>2026 寒假社会实践优秀个人</h3><p>校级优秀个人证明。</p><a href="assets/awards/social-individual.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>2026 寒假社会实践优秀个人</h3><p>校级优秀个人证明。</p><a href="assets/awards/social-individual.pdf" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>2023—2024 学年优秀青年志愿者</h3><p>大连理工大学大工书院。</p><a href="assets/awards/volunteer-2023-24.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>2023—2024 学年优秀青年志愿者</h3><p>大连理工大学大工书院。</p><a href="assets/awards/volunteer-2023-24.pdf" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
       </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>2026 国创赛校内选拔赛</h3><p>校级金奖、银奖获奖名单公示（官方 PDF）。</p><a href="assets/awards/guochuang-list.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>2026 国创赛校内选拔赛</h3><p>校级金奖、银奖获奖名单公示（官方 PDF）。</p><a href="assets/awards/guochuang-list.pdf" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>2026 统计建模校赛</h3><p>校级三等奖获奖名单（官方 PDF）。</p><a href="assets/awards/statistics-list.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>2026 统计建模校赛</h3><p>校级三等奖获奖名单（官方 PDF）。</p><a href="assets/awards/statistics-list.pdf" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
         <div class="proof-card">
           <div class="proof-body"><h3>2026 计算机设计大赛</h3><p>校级二等奖证书（Luminote）。</p><a href="assets/awards/cs-design-cert.jpg" target="_blank" rel="noopener">查看原图 →</a></div>
         </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>第27届全国大学生英语竞赛</h3><p>初赛成绩表；PDF 文件。</p><a href="assets/awards/neccs-2025.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>第27届全国大学生英语竞赛</h3><p>初赛成绩表；Excel 文件。</p><a href="assets/awards/neccs-2025.xls" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>第26届青年文学艺术奖</h3><p>院级获奖统计表；PDF 文件。</p><a href="assets/awards/youth-literature-2025.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>第26届青年文学艺术奖</h3><p>院级获奖统计表；Excel 文件。</p><a href="assets/awards/youth-literature-2025.xlsx" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
         <div class="proof-card">
-          <div class="proof-body"><h3>2026“橙睿杯”</h3><p>院三等奖获奖统计表；PDF 文件。</p><a href="assets/awards/orange-cup-2026.pdf" target="_blank" rel="noopener">打开 PDF →</a></div>
+          <div class="proof-body"><h3>2026“橙睿杯”</h3><p>院三等奖获奖统计表；Excel 文件。</p><a href="assets/awards/orange-cup-2026.xlsx" target="_blank" rel="noopener">下载 Excel →</a></div>
         </div>
         <div class="proof-card">
           <div class="proof-body"><h3>L.D 游戏研出彩杯</h3><p>半决赛 KFC VS QPG 比赛视频。</p><a href="https://www.bilibili.com/video/BV1z9qUBcEyP" target="_blank" rel="noopener">打开 B站视频 →</a></div>
@@ -144,10 +150,61 @@
         <p>不与竞赛混在一起，单独列出。</p>
       </div>
       <div class="award-grid">
-        <div class="award reveal"><h3>2025 年度优秀团员</h3><p>校级优秀团员、院级优秀团员；支部获校级先进团支部。</p><a class="award-link" href="assets/awards/youxiu-tuanyuan-2025.pdf" target="_blank" rel="noopener">证明：获评名单（PDF）→</a></div>
+        <div class="award reveal"><h3>2025 年度优秀团员</h3><p>校级优秀团员、院级优秀团员；支部获校级先进团支部。</p><a class="award-link" href="assets/awards/youxiu-tuanyuan-2025.xlsx" target="_blank" rel="noopener">证明：获评名单（Excel）→</a></div>
         <div class="award reveal"><h3>2024—2025 学年优秀志愿者</h3><p>校级优秀青年志愿者、三星级志愿者。</p><a class="award-link" href="assets/awards/volunteer-2023-24.pdf" target="_blank" rel="noopener">证明：公示 →</a></div>
         <div class="award reveal"><h3>社会实践与文化艺术</h3><p>社会实践奖、文化艺术奖、组织服务奖等素质类荣誉。</p><p class="small muted" style="margin:0.35rem 0"><a href="assets/awards/social-team.pdf" target="_blank" rel="noopener">优秀团队</a> · <a href="assets/awards/social-report.pdf" target="_blank" rel="noopener">优秀调研报告</a> · <a href="assets/awards/social-individual.pdf" target="_blank" rel="noopener">优秀个人</a></p></div>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="source-tables">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="section-index">04 / 源表</span><h2>源表摘录</h2></div>
+        <p>这些奖项的原始材料是 Excel 表格。下面只摘出本人相关行，完整原表可在每张表后下载。</p>
+      </div>
+
+      <h3>第27届全国大学生英语竞赛（NECCS）</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>序号</th><th>学院、书院</th><th>学号</th><th>姓名</th><th>成绩</th><th>获奖等级</th></tr></thead>
+          <tbody><tr><td>267</td><td>求实书院</td><td>20242081267</td><td>张广轩</td><td>110</td><td>三等奖</td></tr></tbody>
+        </table>
+      </div>
+      <p class="source-note">来源：2025年全国大学生英语竞赛初赛成绩表（C类）。<a href="assets/awards/neccs-2025.xls" target="_blank" rel="noopener">下载源表 →</a></p>
+
+      <h3>2026“橙睿杯”理论先锋角逐赛</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>姓名</th><th>活动级别</th><th>活动名称</th><th>获奖等级</th><th>团体项目</th><th>所属部门</th></tr></thead>
+          <tbody><tr><td>张广轩</td><td>院级</td><td>2026“橙睿杯”理论先锋角逐赛</td><td>三等奖</td><td>是</td><td>组织建设办公室</td></tr></tbody>
+        </table>
+      </div>
+      <p class="source-note">来源：软件学院、国际信息与软件学院2025-2026学年文体活动参与及获奖情况统计。<a href="assets/awards/orange-cup-2026.xlsx" target="_blank" rel="noopener">下载源表 →</a></p>
+
+      <h3>第26届青年文学艺术奖</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>姓名</th><th>活动级别</th><th>活动名称</th><th>获奖等级</th><th>数量</th><th>所属部门</th></tr></thead>
+          <tbody>
+            <tr><td>张广轩</td><td>院级</td><td>第26届青年文学艺术奖</td><td>一等奖</td><td>2项</td><td>社团发展办公室</td></tr>
+            <tr><td>张广轩</td><td>院级</td><td>第26届青年文学艺术奖</td><td>三等奖</td><td>9项</td><td>社团发展办公室</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">来源：2024-2025学年文体活动参与及获奖情况统计。<a href="assets/awards/youth-literature-2025.xlsx" target="_blank" rel="noopener">下载源表 →</a></p>
+
+      <h3>2025 年度优秀团员</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>序号</th><th>姓名</th><th>所属团支部</th><th>学号</th><th>获评称号</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>91</td><td>张广轩</td><td>软2408团支部</td><td>20242081267</td><td>校优秀团员</td><td>先进团支部追加</td></tr>
+            <tr><td>86</td><td>张广轩</td><td>软2408团支部</td><td>20242081267</td><td>院优秀团员</td><td>团总支推荐</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">来源：软件学院、国际信息与软件学院2025年度两优一先获评名单。<a href="assets/awards/youxiu-tuanyuan-2025.xlsx" target="_blank" rel="noopener">下载源表 →</a></p>
     </div>
   </section>
 </main>
