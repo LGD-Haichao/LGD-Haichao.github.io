@@ -403,6 +403,7 @@ small { font-size: 0.86em; }
 .card-cover--vision { background: linear-gradient(135deg, #2b2a5e, #4b4a8f); }
 .card-cover--gas { background: linear-gradient(135deg, #26343d, #41606b); }
 .card-cover--fire { background: linear-gradient(135deg, #6b2317, #a63c22); }
+.card-cover--forge { background: linear-gradient(135deg, #1c3b34, #3f7d63); }
 .card-cover .cover-icon { width: 34px; height: 34px; opacity: 0.9; }
 .card-cover .cover-num {
   font-family: var(--mono);
