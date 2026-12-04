@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作品集 — 张广轩 · 用户研究 / 游戏发行运营 / AI 产品</title>
+<meta name="description" content="张广轩的作品集：用户研究、游戏发行与活动运营、AI 产品、内容写作与技术项目。">
+<meta name="author" content="Guangxuan Zhang">
+<meta name="theme-color" content="#13233f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="作品集 — 张广轩">
+<meta property="og:description" content="用户研究、游戏发行与活动运营、AI 产品、内容写作与技术项目。">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+.pf-hero { padding: clamp(3.5rem, 7vw, 6.5rem) 0 2.5rem; }
+.pf-kicker { display:inline-flex; align-items:center; gap:.55rem; font-size:.74rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); font-weight:700; }
+.pf-kicker::before { content:""; width:22px; height:1px; background:var(--accent); display:inline-block; }
+.pf-hero h1 { font-size:clamp(2.35rem, 5.6vw, 4.5rem); line-height:1.07; margin:.8rem 0 1.1rem; max-width:15ch; }
+.pf-hero h1 em { font-style:normal; color:var(--accent); }
+.pf-lede { max-width:63ch; color:var(--muted); font-size:1.02rem; line-height:1.85; }
+.pf-stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.8rem; margin-top:1.8rem; }
+.pf-stat { border:1px solid var(--line); border-radius:14px; padding:1rem 1.05rem; background:var(--surface); }
+.pf-stat strong { display:block; font-size:1.35rem; line-height:1.1; color:var(--text); }
+.pf-stat span { display:block; margin-top:.35rem; font-size:.75rem; color:var(--muted); line-height:1.5; }
+.pf-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.pf-card { display:flex; flex-direction:column; border:1px solid var(--line); border-radius:16px; overflow:hidden; background:var(--surface); min-height:100%; transition:transform .18s ease, box-shadow .18s ease; }
+.pf-card:hover { transform:translateY(-3px); box-shadow:0 14px 34px rgba(19,35,63,.10); }
+.pf-cover { min-height:118px; padding:1rem; display:flex; align-items:flex-end; justify-content:space-between; background:linear-gradient(135deg,#eaf1f7,#d7e5f1); position:relative; overflow:hidden; }
+.pf-cover::after { content:""; position:absolute; width:150px; height:150px; border:1px solid rgba(19,35,63,.14); border-radius:50%; right:-45px; top:-65px; }
+.pf-cover--warm { background:linear-gradient(135deg,#f8eee4,#f1dcc8); }
+.pf-cover--green { background:linear-gradient(135deg,#e8f2ea,#cfe4d6); }
+.pf-cover--ink { background:linear-gradient(135deg,#1d304c,#0d1b2e); color:#fff; }
+.pf-cover--ink .pf-num { color:rgba(255,255,255,.7); }
+.pf-cover--ink .pf-icon { color:#fff; }
+.pf-num { font-size:.72rem; letter-spacing:.12em; color:var(--muted); font-weight:700; z-index:1; }
+.pf-icon { font-size:1.5rem; color:var(--navy); z-index:1; }
+.pf-body { padding:1.1rem 1.1rem 1.2rem; display:flex; flex-direction:column; gap:.55rem; flex:1; }
+.pf-cat { font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+.pf-card h3 { margin:0; font-size:1.15rem; line-height:1.35; }
+.pf-card p { margin:0; color:var(--muted); font-size:.86rem; line-height:1.75; }
+.pf-card .pf-result { margin-top:auto; padding-top:.7rem; border-top:1px solid var(--line); font-size:.78rem; color:var(--text); line-height:1.65; }
+.pf-links { margin-top:.7rem; display:flex; flex-wrap:wrap; gap:.8rem; font-size:.78rem; font-weight:700; }
+.pf-links a { color:var(--accent); text-decoration:none; }
+.pf-links a:hover { text-decoration:underline; }
+.pf-feature { display:grid; grid-template-columns:1.05fr .95fr; gap:1.25rem; align-items:stretch; }
+.pf-feature-main { border:1px solid var(--line); border-radius:18px; padding:1.35rem; background:var(--surface); }
+.pf-feature-main .pf-cat { margin-bottom:.45rem; }
+.pf-feature-main h3 { margin:.1rem 0 .55rem; font-size:1.35rem; }
+.pf-feature-main p { color:var(--muted); font-size:.9rem; line-height:1.8; margin:.5rem 0; }
+.pf-feature-side { border-radius:18px; padding:1.35rem; background:var(--navy); color:#fff; display:flex; flex-direction:column; justify-content:space-between; }
+.pf-feature-side .pf-cat { color:#9fc4e4; }
+.pf-feature-side h3 { color:#fff; margin:.2rem 0 .6rem; }
+.pf-feature-side p { color:rgba(255,255,255,.72); font-size:.84rem; line-height:1.8; }
+.pf-mini { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.5rem; margin-top:.8rem; }
+.pf-mini div { border:1px solid rgba(255,255,255,.16); border-radius:10px; padding:.6rem .65rem; font-size:.72rem; color:rgba(255,255,255,.78); line-height:1.5; }
+.pf-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; }
+.pf-item { border:1px solid var(--line); border-radius:13px; padding:.9rem 1rem; background:var(--surface); }
+.pf-item h3 { margin:0 0 .25rem; font-size:.96rem; }
+.pf-item p { margin:0; color:var(--muted); font-size:.8rem; line-height:1.65; }
+.pf-item .pf-links { margin-top:.45rem; font-size:.74rem; }
+.pf-evidence { display:grid; grid-template-columns:1.1fr .9fr; gap:1.25rem; align-items:start; }
+.pf-evidence-box { border:1px solid var(--line); border-radius:16px; padding:1.1rem 1.2rem; background:var(--surface); }
+.pf-evidence-box h3 { margin:.1rem 0 .7rem; }
+.pf-evidence-box ul { margin:0; padding-left:1.1rem; color:var(--muted); font-size:.84rem; line-height:1.8; }
+.pf-evidence-box li + li { margin-top:.25rem; }
+.pf-downloads { display:flex; flex-wrap:wrap; gap:.55rem; margin-top:.9rem; }
+.pf-downloads a { border:1px solid var(--line); border-radius:999px; padding:.45rem .7rem; font-size:.75rem; color:var(--text); text-decoration:none; }
+.pf-downloads a:hover { border-color:var(--accent); color:var(--accent); }
+.pf-note { font-size:.78rem; color:var(--muted); line-height:1.7; }
+@media (max-width: 980px) { .pf-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .pf-feature, .pf-evidence { grid-template-columns:1fr; } }
+@media (max-width: 680px) { .pf-stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .pf-grid { grid-template-columns:1fr; } .pf-list { grid-template-columns:1fr; } .pf-mini { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="张广轩 — 首页">
+      <span class="brand-mark" aria-hidden="true">GZ</span>
+      <span class="brand-text"><span class="brand-name">张广轩</span><span class="brand-sub">软件工程 · 大连理工</span></span>
+    </a>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="主导航">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="projects/index.html">项目</a>
+      <a class="nav-link" href="portfolio.html" aria-current="page">作品集</a>
+      <a class="nav-link" href="more.html">更多</a>
+      <a class="nav-link" href="awards.html">奖项</a>
+      <a class="nav-link" href="resume.html">简历</a>
+      <a class="nav-link" href="#contact">联系</a>
+    </nav>
+    <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="pf-hero">
+    <div class="wrap">
+      <span class="pf-kicker">Selected work · 2025—2026</span>
+      <h1>把问题弄清楚，<br>再做成<em>能用的东西。</em></h1>
+      <p class="pf-lede">软件工程 2028 届。做过用户研究、游戏发行与活动运营、AI 产品和内容写作。我的做法通常很笨：先去现场、跟人聊、把数据摊开，再决定要做什么；最后尽量留下别人能看懂、能接着用的报告、页面或工具。</p>
+      <div class="pf-stats" aria-label="关键数字">
+        <div class="pf-stat"><strong>300+</strong><span>人次用户访谈<br>医院 / 居民 / 患者</span></div>
+        <div class="pf-stat"><strong>80+</strong><span>份有效问卷<br>回收率最高 92.3%</span></div>
+        <div class="pf-stat"><strong>60+</strong><span>场校园活动<br>500+ 小时志愿服务</span></div>
+        <div class="pf-stat"><strong>40+</strong><span>篇公众号推文<br>累计 1 万+ 浏览</span></div>
+      </div>
+      <div class="btn-row" style="margin-top:1.5rem">
+        <a class="btn btn--primary" href="resume.html">看简历</a>
+        <a class="btn" href="https://github.com/LGD-Haichao" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="mailto:20465685@qq.com?subject=Hello%20Guangxuan">邮件</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="selected">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="section-index">01 / 选出来的六件事</span><h2>每件都能说清楚：我做了什么，结果是什么。</h2></div>
+        <p>不是把做过的所有事堆上来。这里放的是能代表研究、运营、产品和内容能力的五件作品；其余项目放在下面。</p>
+      </div>
+      <div class="pf-grid">
+        <a class="pf-card" href="projects/zh/ziyun-xinghuo.html">
+          <div class="pf-cover"><span class="pf-num">01 / 用户研究</span><span class="pf-icon">◎</span></div>
+          <div class="pf-body">
+            <span class="pf-cat">数字医疗 · 访谈 / 需求</span>
+            <h3>紫韵·星火</h3>
+            <p>围绕基层数字医疗，参与医生版和居民版访谈提纲，完成 300+ 人次访谈；把记录整理成用户使用过程、需求清单和优先级。</p>
+            <div class="pf-result">形成 3 份共建协议、4 封表扬信、2 篇资政报告；团队校一等奖，个人校二等奖/院一等奖。</div>
+            <div class="pf-links"><span>文稿与宣传负责人</span><a href="assets/portfolio/ziyun.pdf">PDF 摘要 →</a></div>
+          </div>
+        </a>
+
+        <a class="pf-card" href="projects/zh/xinju-liaoshen.html">
+          <div class="pf-cover pf-cover--warm"><span class="pf-num">02 / 调研 / 政策</span><span class="pf-icon">⌁</span></div>
+          <div class="pf-body">
+            <span class="pf-cat">集成电路 · 数据 / 写作</span>
+            <h3>芯聚辽沈</h3>
+            <p>去沈阳看集成电路人才为什么留不住。设计并回收 81 份有效问卷，访谈 601 所、芯源微和省市人社部门，整理约 4 万字访谈和调研记录。</p>
+            <div class="pf-result">基于问卷和访谈形成资政报告，被沈阳市社会保险事业服务中心采用；团队校二等奖。</div>
+            <div class="pf-links"><span>宣传组组长</span><a href="assets/portfolio/xinju.pdf">PDF 摘要 →</a></div>
+          </div>
+        </a>
+
+        <a class="pf-card" href="projects/zh/low-vision-assistant.html">
+          <div class="pf-cover pf-cover--green"><span class="pf-num">03 / AI 产品</span><span class="pf-icon">◌</span></div>
+          <div class="pf-body">
+            <span class="pf-cat">无障碍阅读 · 需求 / 评测</span>
+            <h3>低视力 AI 阅读助手</h3>
+            <p>拆解药品说明书、化验单和图表的阅读任务，设计双通道 OCR 加多模态 LLM 流程与评测方案；规划约 1000 张图像、20 名用户评测。</p>
+            <div class="pf-result">关注识别准确率、回答依据、拒答和阅读时长；项目仍在方案/评测阶段，客户端未开发。</div>
+            <div class="pf-links"><span>项目协调/产品方案</span><a href="assets/portfolio/lowvision.pdf">PDF 摘要 →</a></div>
+          </div>
+        </a>
+
+        <a class="pf-card" href="projects/zh/prose-forge.html">
+          <div class="pf-cover pf-cover--ink"><span class="pf-num">04 / AI 工具</span><span class="pf-icon">⌘</span></div>
+          <div class="pf-body">
+            <span class="pf-cat">中文写作 · 规则 / 评测</span>
+            <h3>文风锻造</h3>
+            <p>和 AI 协作完成的 DeepSeek Harness 插件：扫描、机械修复、结构审计同一份零依赖代码实现，配套 145 项断言。</p>
+            <div class="pf-result">20 项排版检查、17 组文风规则、4 项结构审计；两个发行版，十份文档自扫零命中，完成两次平台上架。</div>
+            <div class="pf-links"><span>项目发起 / 规则与取舍</span><a href="https://github.com/LGD-Haichao/dsh-prose-forge" target="_blank" rel="noopener">GitHub →</a></div>
+          </div>
+        </a>
+
+        <a class="pf-card" href="projects/zh/cishen-weiju.html">
+          <div class="pf-cover pf-cover--warm"><span class="pf-num">05 / 活动 / 内容</span><span class="pf-icon">✳</span></div>
+          <div class="pf-body">
+            <span class="pf-cat">校园活动 · 团队 / 传播</span>
+            <h3>支教与母校行</h3>
+            <p>15 人团队、14 天支教；做课程排期、队员分工、安全后勤和宣传，累计 13 篇推文。母校行两年分别任队长/副队长，带 15 人团队。</p>
+            <div class="pf-result">支教团队校二等奖、调研报告校一等奖；母校行团队校三等奖，问卷 91 份发放/84 份有效，回收率 92.3%。</div>
+            <div class="pf-links"><span>副队长 / 队长</span><a href="projects/zh/cishen-weiju.html">项目页 →</a></div>
+          </div>
+        </a>
+
+        <a class="pf-card" href="resume.html">
+          <div class="pf-cover"><span class="pf-num">06 / 游戏</span><span class="pf-icon">◈</span></div>
+          <div class="pf-body">
+            <span class="pf-cat">MOBA · 赛事 / 社区</span>
+            <h3>游戏与电竞社区</h3>
+            <p>英雄联盟端游 2664.3 小时、2211 场；手游 388 场、66.8% 胜率。LD 游戏研出彩杯亚军、首发中单，半决赛视频 BV1z9qUBcEyP。</p>
+            <div class="pf-result">B站不定期直播；加入 LNG.Ycx、LGD.Shaoye、Shanji 等选手粉丝群；长期看版本、赛事和玩家社区。</div>
+            <div class="pf-links"><span>玩家 / 赛事参与者</span><a href="resume.html">简历里的游戏模块 →</a></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="games">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="section-index">02 / 游戏与社区</span><h2>不只玩，也看版本、赛事和玩家怎么想。</h2></div>
+        <p>游戏是长期兴趣，也是我理解玩家、社区和内容运营的入口。</p>
+      </div>
+      <div class="pf-feature">
+        <div class="pf-feature-main">
+          <span class="pf-cat">MOBA / 主攻品类</span>
+          <h3>英雄联盟端游 / 手游</h3>
+          <p>端游累计 2664.3 小时、2211 场，长期看版本更新、英雄优先级、对线团战和赛事内容；手游 388 场、66.8% 胜率，主玩射手、单人路和辅助。</p>
+          <p>版本更新后，我会先区分“数值调整”和“机制变化”，再对照高分段对局、更新说明和玩家社区情绪，判断哪些改动真正影响英雄优先级和对线节奏。低段位容易把击杀数当优势，我复盘时更看兵线、资源和下一波团战能不能接。</p>
+          <p>赛事与社区：LD 游戏研出彩杯亚军、首发中单，半决赛视频 BV1z9qUBcEyP；B站不定期直播英雄联盟，加入 LNG.Ycx、LGD.Shaoye、Shanji 等选手粉丝群。</p>
+          <div class="pf-links"><a href="resume.html">简历里的游戏经历 →</a></div>
+        </div>
+        <aside class="pf-feature-side">
+          <div>
+            <span class="pf-cat">Other games</span>
+            <h3>自走棋、王者、雀魂</h3>
+            <p>云顶之弈、金铲铲之战看赛季机制、阵容经济、装备和社区攻略；王者荣耀最高王者 12 星，主要是组排/五排的社交场景；雀魂 375 局，关注牌效、防守和读牌。</p>
+            <div class="pf-mini">
+              <div>端游 2664.3h<br>2211 场</div>
+              <div>手游 388 场<br>66.8% 胜率</div>
+              <div>LD 杯亚军<br>首发中单</div>
+              <div>B站直播<br>选手粉丝群</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="more-work">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="section-index">03 / 其他项目</span><h2>研究、技术、组织，都留下过可检查的结果。</h2></div>
+        <p>这些不是主推作品，但能补上技术、数据和组织能力的证据。</p>
+      </div>
+      <div class="pf-list">
+        <article class="pf-item"><h3>2026 全国大学生数学建模竞赛 A 题</h3><p>队长/论文手；把药材烘干问题简化为径向一维传热-传质，问题三 57.27 小时、问题四 50.93 小时；省三等奖。</p></article>
+        <article class="pf-item"><h3>STM32 气体传感电路设计研究</h3><p>5 个传感器的采集、校准和两级采样；负责嵌入式 C、手机端、器件采购和测试；国创赛校银、攀登杯院赛奖项。</p></article>
+        <article class="pf-item"><h3>多光谱火焰监测机器人</h3><p>两人团队技术负责人；完成星闪 HiSpark 小车、多光谱火焰传感和 AI 视觉联调；第八届全国大学生嵌入式芯片与系统设计竞赛芯片应用赛道北部赛区三等奖。</p></article>
+        <article class="pf-item"><h3>学生工作 / 活动运营</h3><p>软 2408 团支部书记、青协干事/副会长、团总支宣传委员、漫研社副社长；组织 60+ 场活动、500+ 小时志愿时长、8 篇推文/7000+ 阅读。</p></article>
+        <article class="pf-item"><h3>内容写作</h3><p>40+ 篇公众号推文、累计 1 万+ 浏览；写过 6 篇公众号和 2 篇新闻稿；做过选题、采访、写作、排版和数据复盘。</p></article>
+        <article class="pf-item"><h3>奖项与证明</h3><p>数模省三、国创赛校金/银、嵌赛北部三、计算机设计校二、统计建模校三、程序设计/大工之星铜奖、攀登杯院二/三。</p><div class="pf-links"><a href="awards.html">奖项与证明材料 →</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="evidence">
+    <div class="wrap">
+      <div class="pf-evidence">
+        <div class="pf-evidence-box">
+          <span class="pf-cat">04 / 可下载材料</span>
+          <h3>先看原始材料，再看结论。</h3>
+          <ul>
+            <li>紫韵·星火：访谈、需求与报告摘要</li>
+            <li>芯聚辽沈：问卷、访谈与资政报告摘要</li>
+            <li>低视力 AI 阅读助手：产品方案与评测设计</li>
+            <li>STM32 气体传感：系统方案与测试记录</li>
+          </ul>
+          <div class="pf-downloads">
+            <a href="assets/portfolio/ziyun.pdf">紫韵 PDF</a>
+            <a href="assets/portfolio/xinju.pdf">芯聚 PDF</a>
+            <a href="assets/portfolio/lowvision.pdf">低视力 PDF</a>
+            <a href="assets/portfolio/gas.pdf">STM32 PDF</a>
+          </div>
+        </div>
+        <div class="pf-evidence-box">
+          <h3>链接</h3>
+          <ul>
+            <li><a href="resume.html">简历主页</a></li>
+            <li><a href="awards.html">奖项与证明材料</a></li>
+            <li><a href="projects/index.html">全部项目</a></li>
+            <li><a href="https://github.com/LGD-Haichao">GitHub / LGD-Haichao</a></li>
+            <li><a href="https://github.com/LGD-Haichao/dsh-prose-forge">文风锻造仓库</a></li>
+            <li><a href="https://lgd-haichao.github.io/">个人主页</a></li>
+          </ul>
+          <p class="pf-note">部分项目材料做了脱敏；没有把握的数字不写，没做完的产品不写成已交付。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="hero-card contact-card reveal" style="display:flex;justify-content:space-between;gap:2rem;align-items:center;flex-wrap:wrap">
+        <div>
+          <div class="eyebrow">联系</div>
+          <h2 style="margin-bottom:.25rem">想聊项目，或者想看看某份原始材料，都可以找我。</h2>
+          <p class="muted" style="margin-bottom:.2rem">邮件最快：<a href="mailto:20465685@qq.com?subject=Hello%20Guangxuan">20465685@qq.com</a></p>
+          <p class="small muted mb-0">大连 · 软件工程 2028 届 · 可实习</p>
+        </div>
+        <div class="btn-row" style="margin:0">
+          <a class="btn btn--primary" href="mailto:20465685@qq.com?subject=Hello%20Guangxuan">发邮件</a>
+          <a class="btn" href="https://github.com/LGD-Haichao" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><div class="footer-brand">张广轩 · Guangxuan Zhang</div><p class="footer-note">软件工程 · 用户研究 · 游戏发行运营 · AI 产品</p></div>
+      <div class="footer-links">
+        <a href="mailto:20465685@qq.com">邮件</a>
+        <a href="https://github.com/LGD-Haichao" target="_blank" rel="noopener">GitHub</a>
+        <a href="resume.html">简历</a>
+        <a href="projects/index.html">项目</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> 张广轩 · Dalian, China</span></div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
