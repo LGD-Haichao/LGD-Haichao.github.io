@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>文风锻造｜张广轩</title>
-<meta name="description" content="一个 DeepSeek Harness 插件：常驻文风契约、17 组文风规则、20 项中文排版检查、4 个结构指标，MIT 开源。">
+<meta name="description" content="一个DeepSeek Harness插件：常驻文风契约、17组文风规则、20项中文排版检查、4个结构指标，MIT开源。">
 <meta name="author" content="张广轩">
 <meta name="theme-color" content="#13233f">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
@@ -42,39 +42,39 @@
       <p class="eyebrow">工具 · 写作</p>
       <h1>文风锻造</h1>
       <p class="lede">中文稿子的毛病分两层：词好抓，结构难抓。这个插件两层都查，能机械修的当场修，修不了的给出位置和理由。</p>
-      <div class="tag-row"><span class="tag">DSH 插件</span><span class="tag">Node</span><span class="tag">规则引擎</span><span class="tag">中文排版</span><span class="tag">MIT 开源</span></div>
-      <dl class="project-meta"><div><dt>角色</dt><dd>设计并开发</dd></div><div><dt>时间</dt><dd>2026.11— 持续迭代</dd></div><div><dt>形态</dt><dd>DeepSeek Harness 插件</dd></div><div><dt>当前版本</dt><dd>0.7.29，58 次提交</dd></div></dl>
+      <div class="tag-row"><span class="tag">DSH插件</span><span class="tag">Node</span><span class="tag">规则引擎</span><span class="tag">中文排版</span><span class="tag">MIT开源</span></div>
+      <dl class="project-meta"><div><dt>角色</dt><dd>设计并开发</dd></div><div><dt>时间</dt><dd>2026.11— 持续迭代</dd></div><div><dt>形态</dt><dd>DeepSeek Harness插件</dd></div><div><dt>当前版本</dt><dd>0.7.29，58次提交</dd></div></dl>
     </div>
   </section>
   <div class="wrap project-body">
     <article class="prose">
-<p>它是我给自己写的写作检查器：装进 DeepSeek Harness 里，每轮提醒我怎么说话，也能在交付前替我把稿子扫一遍。</p>
+<p>它是我给自己写的写作检查器：装进DeepSeek Harness里，每轮提醒我怎么说话，也能在交付前替我把稿子扫一遍。</p>
 <h2>为什么做</h2>
-<p>AI 写中文有一套稳定毛病：套话、平行否定、伪严谨、每段一样长、每节都来一句小结。前几样用词表能抓，后面几样抓不到，因为它们是分布，不是词组。我需要的东西不是一键重写——那会把作者自己的语气一起改掉——而是先告诉我哪里像机器写的、哪条能直接改、哪条只是口味。</p>
+<p>AI写中文有一套稳定毛病：套话、平行否定、伪严谨、每段一样长、每节都来一句小结。前几样用词表能抓，后面几样抓不到，因为它们是分布，不是词组。我需要的东西是先告诉我哪里像机器写的、哪条能直接改、哪条只是口味；一键重写会把作者自己的语气一起改掉。</p>
 <h2>一个插件，三面挂载</h2>
-<p>常驻文风契约每轮进系统提示词：聊天回复短促，写文件换成完整句子，严谨靠给范围而不是删字。一个扫描工具，既能吃一段文本，也能吃一个文件路径。两个技能，一个管写作流程，一个管文件交付规范。插件本身零依赖，Node 20 以上。</p>
+<p>常驻文风契约每轮进系统提示词：聊天回复短促，写文件换成完整句子，严谨靠给范围而不是删字。一个扫描工具，既能吃一段文本，也能吃一个文件路径。两个技能，一个管写作流程，一个管文件交付规范。插件本身零依赖，Node 20以上。</p>
 <h2>三层检查</h2>
-<p>文风层是 17 组正则，中英混排都认，命中给位置、上下文和改法。排版层 20 项，管半角标点、汉字与英文数字之间的空格、引号括号配对、标点跑到行首这些硬伤，能机械修的给替换结果。结构层算 4 个指标：句长变异系数、段落长度变异系数、加粗占比、列表行占比。</p>
+<p>文风层是17组正则，中英混排都认，命中给位置、上下文和改法。排版层20项，管半角标点、汉字与英文数字之间的空格、引号括号配对、标点跑到行首这些硬伤，能机械修的给替换结果。结构层算4个指标：句长变异系数、段落长度变异系数、加粗占比、列表行占比。</p>
 <p>全篇一样整齐的时候，统计指标比任何词表都先报警。反过来，命中多也未必是坏稿——所以判定带下限。</p>
 <h2>几个设计决定</h2>
-<p>判定有下限：命中不到 3 处，最高只判「基本干净」，一个词不该给整段定性。中英分开算：汉字算 1、英文词算 2，一句 80 个字符的英文不会被误判成「句子太长」。代码不算散文：围栏块、行内代码、URL、20 字以内的引文、文件头 frontmatter 先掩掉再扫，讲规则时引用被禁的词不会被当成违规。</p>
-<p>长文档不进上下文：给一个路径，只回报告，五千字的稿子也不占对话额度。成本也能量：每轮固定 2088 字，其中契约 1162 字、工具描述 656 字、技能目录 270 字，用 <code>measure.mjs</code> 实测。</p>
+<p>判定有下限：命中不到3处，最高只判「基本干净」，一个词不该给整段定性。中英分开算：汉字算1、英文词算2，一句80个字符的英文不会被误判成「句子太长」。代码不算散文：围栏块、行内代码、URL、20字以内的引文、文件头frontmatter先掩掉再扫，讲规则时引用被禁的词不会被当成违规。</p>
+<p>长文档不进上下文：给一个路径，只回报告，五千字的稿子也不占对话额度。成本也能量：每轮固定2088字，其中契约1162字、工具描述656字、技能目录270字，用 <code>measure.mjs</code> 实测。</p>
 <figure class="figure">
-  <img src="../../assets/projects/prose-forge/before-after.png" alt="prose_fix 修复前后对比：原稿里汉字与英文、数字之间的空格和全角数字，被就地改掉" loading="lazy">
-  <figcaption>prose_fix 的一次修复：三处机械问题就地改掉，代码块、frontmatter 和链接括号跳过不动；再跑一遍，改动数为 0。</figcaption>
+  <img src="../../assets/projects/prose-forge/before-after.png" alt="prose_fix修复前后对比：原稿里汉字与英文、数字之间的空格和全角数字，被就地改掉" loading="lazy">
+  <figcaption>prose_fix的一次修复：三处机械问题就地改掉，代码块、frontmatter和链接括号跳过不动；再跑一遍，改动数为0。</figcaption>
 </figure>
 <h2>现在做到哪</h2>
-<p>版本 0.7.29，GitHub 上打了同名 Release，每一版改了什么写在 CHANGELOG 里。第一版在 11 月 27 日，之后主要做三件事：补排版检查和示例库、修中英混排的误判、把机械修正做到幂等。它还只能装在 DeepSeek Harness 里，单独拿走 SKILL.md 不起作用，这一点写进了安装前的依赖说明。</p>
-<p>代码 MIT 开源，仓库在 <a href="https://github.com/LGD-Haichao/dsh-prose-forge" target="_blank" rel="noopener">LGD-Haichao/dsh-prose-forge</a>，发布页是 <a href="https://github.com/LGD-Haichao/dsh-prose-forge/releases/tag/v0.7.29" target="_blank" rel="noopener">v0.7.29</a>。</p>
+<p>版本0.7.29，GitHub上打了同名Release，每一版改了什么写在CHANGELOG里。第一版在11月27日，之后主要做三件事：补排版检查和示例库、修中英混排的误判、把机械修正做到幂等。它还只能装在DeepSeek Harness里，单独拿走SKILL.md不起作用，这一点写进了安装前的依赖说明。</p>
+<p>代码MIT开源，仓库在 <a href="https://github.com/LGD-Haichao/dsh-prose-forge" target="_blank" rel="noopener">LGD-Haichao/dsh-prose-forge</a>，发布页是 <a href="https://github.com/LGD-Haichao/dsh-prose-forge/releases/tag/v0.7.29" target="_blank" rel="noopener">v0.7.29</a>。</p>
 <h2>复盘</h2>
-<p>最反直觉的一点：我原以为该砍的是文风契约，量出来工具描述更肥——两个入口各自带着完整描述和 schema，合计 1391 字。合并成一个工具后降到 621 字，后来加排版检查和示例库，又回到 656。功能多了两样，每轮成本基本没动。</p>
-<p>另一件事是「AI 味」的落点。我一开始以为词表够用，做完结构指标才明白，每段一样长这种事，任何禁用词清单都发现不了。</p>
-<p class="small muted">说明：仓库公开在 GitHub，MIT 许可，发布了 v0.7.29，版本号与 package.json 一致；安装方式是从 GitHub 直接拉取，所以没有下载量统计。到现在还没收到外部反馈，试用里遇到问题可以直接开 issue，我按 issue 改。</p>
+<p>最反直觉的一点：我原以为该砍的是文风契约，量出来工具描述更肥——两个入口各自带着完整描述和schema，合计1391字。合并成一个工具后降到621字，后来加排版检查和示例库，又回到656。功能多了两样，每轮成本基本没动。</p>
+<p>另一件事是「AI味」的落点。我一开始以为词表够用，做完结构指标才明白，每段一样长这种事，任何禁用词清单都发现不了。</p>
+<p class="small muted">说明：仓库公开在GitHub，MIT许可，发布了v0.7.29，版本号与package.json一致；安装方式是从GitHub直接拉取，所以没有下载量统计。到现在还没收到外部反馈，试用里遇到问题可以直接开issue，我按issue改。</p>
     </article>
     <aside class="project-aside">
       <div class="aside-card">
         <h3>一览</h3>
-        <ul><li><span>角色</span><span>设计并开发</span></li><li><span>时间</span><span>2026.11— 持续迭代</span></li><li><span>形态</span><span>DeepSeek Harness 插件</span></li><li><span>版本</span><span><a href="https://github.com/LGD-Haichao/dsh-prose-forge/releases/tag/v0.7.29" target="_blank" rel="noopener">v0.7.29</a></span></li><li><span>许可</span><span>MIT</span></li><li><span>仓库</span><span><a href="https://github.com/LGD-Haichao/dsh-prose-forge" target="_blank" rel="noopener">GitHub →</a></span></li></ul>
+        <ul><li><span>角色</span><span>设计并开发</span></li><li><span>时间</span><span>2026.11— 持续迭代</span></li><li><span>形态</span><span>DeepSeek Harness插件</span></li><li><span>版本</span><span><a href="https://github.com/LGD-Haichao/dsh-prose-forge/releases/tag/v0.7.29" target="_blank" rel="noopener">v0.7.29</a></span></li><li><span>许可</span><span>MIT</span></li><li><span>仓库</span><span><a href="https://github.com/LGD-Haichao/dsh-prose-forge" target="_blank" rel="noopener">GitHub →</a></span></li></ul>
       </div>
       <div class="aside-card"><h3>相关项目</h3><div class="related"><a href="./low-vision-assistant.html"><span>低视力阅读助手</span><span>→</span></a><a href="./xinju-liaoshen.html"><span>芯聚辽沈</span><span>→</span></a></div></div>
     </aside>

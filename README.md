@@ -7,9 +7,9 @@ A static, dependency-free personal site built for **GitHub Pages**. No build ste
 - 网址：**https://lgd-haichao.github.io/**
 - 仓库：**https://github.com/LGD-Haichao/LGD-Haichao.github.io**
 - 中文主页：**/**；英文主页：**/en.html**；六个项目详情页目前为英文，中文主页每张卡片都有入口。
-- GitHub 链接已写入 `assets/js/site.js` 和 HTML fallback；LinkedIn 暂未填写，页面会自动隐藏，填好后刷新即可显示。
-- 以后更新：在本文件夹修改 → `git add -A && git commit -m "update" && git push`；GitHub Actions 会自动部署。
-- 如果重新建站：把本文件夹内容放到 `<username>.github.io` 仓库根目录，Pages 的 Source 选 **GitHub Actions**。
+- GitHub链接已写入 `assets/js/site.js` 和HTML fallback；LinkedIn暂未填写，页面会自动隐藏，填好后刷新即可显示。
+- 以后更新：在本文件夹修改 → `git add -A && git commit -m "update" && git push`；GitHub Actions会自动部署。
+- 如果重新建站：把本文件夹内容放到 `<username>.github.io` 仓库根目录，Pages的Source选 **GitHub Actions**。
 
 ## 结构
 
