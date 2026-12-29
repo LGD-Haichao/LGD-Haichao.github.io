@@ -404,6 +404,7 @@ small { font-size: 0.86em; }
 .card-cover--gas { background: linear-gradient(135deg, #26343d, #41606b); }
 .card-cover--fire { background: linear-gradient(135deg, #6b2317, #a63c22); }
 .card-cover--forge { background: linear-gradient(135deg, #1c3b34, #3f7d63); }
+.card-cover--study { background: linear-gradient(135deg, #001d52, #0043a8); }
 .card-cover .cover-icon { width: 34px; height: 34px; opacity: 0.9; }
 .card-cover .cover-num {
   font-family: var(--mono);
@@ -682,7 +683,6 @@ small { font-size: 0.86em; }
 .mb-0 { margin-bottom: 0 !important; }
 .text-center { text-align: center; }
 .hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
-
 
 
 
